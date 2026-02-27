@@ -1,0 +1,99 @@
+[
+    {
+        "id": "ent_rc_001",
+        "category": "ration_card",
+        "schemeName": "Public Distribution System (PDS)",
+        "description": "Monthly distribution of subsidized foodgrains to BPL and AAY households.",
+        "entitlements": [
+            "5 kg rice per person per month at ₹3/kg",
+            "5 kg wheat per person per month at ₹2/kg",
+            "1 kg sugar per household per month at ₹13.50/kg"
+        ],
+        "eligibility": "Below Poverty Line (BPL) or Antyodaya Anna Yojana (AAY) card holders",
+        "sla": {
+            "deliveryDays": 5,
+            "responseHours": 48
+        },
+        "coverageDistricts": [
+            "Pune",
+            "Mumbai",
+            "Nagpur",
+            "Nashik",
+            "Thane",
+            "Kolhapur"
+        ]
+    },
+    {
+        "id": "ent_pn_001",
+        "category": "pension",
+        "schemeName": "Indira Gandhi National Old Age Pension Scheme (IGNOAPS)",
+        "description": "Monthly pension for senior citizens from BPL families.",
+        "entitlements": [
+            "₹200 per month for age 60-79 (Central share)",
+            "₹500 per month for age 80+ (Central share)",
+            "State top-up varies by state (₹200 - ₹1000 additional)"
+        ],
+        "eligibility": "Age 60+, belonging to BPL household",
+        "sla": {
+            "deliveryDays": 7,
+            "responseHours": 72
+        },
+        "coverageDistricts": [
+            "Pune",
+            "Mumbai",
+            "Nagpur",
+            "Nashik",
+            "Thane",
+            "Kolhapur"
+        ]
+    },
+    {
+        "id": "ent_hs_001",
+        "category": "housing",
+        "schemeName": "Pradhan Mantri Awas Yojana (PMAY)",
+        "description": "Affordable housing for economically weaker sections and low-income groups.",
+        "entitlements": [
+            "Up to ₹2.5 lakh subsidy for EWS category",
+            "Up to ₹1.5 lakh subsidy for LIG category",
+            "Pucca house with minimum 25 sq.m. carpet area"
+        ],
+        "eligibility": "Household income up to ₹3 lakh (EWS) or ₹6 lakh (LIG), no pucca house owned",
+        "sla": {
+            "deliveryDays": 365,
+            "responseHours": 168
+        },
+        "coverageDistricts": [
+            "Pune",
+            "Mumbai",
+            "Nagpur",
+            "Nashik",
+            "Thane",
+            "Kolhapur"
+        ]
+    },
+    {
+        "id": "ent_hc_001",
+        "category": "healthcare",
+        "schemeName": "Ayushman Bharat — Pradhan Mantri Jan Arogya Yojana (PM-JAY)",
+        "description": "Health insurance cover of ₹5 lakh per family per year for secondary and tertiary hospitalization.",
+        "entitlements": [
+            "₹5 lakh health cover per family per year",
+            "Cashless treatment at empanelled hospitals",
+            "Coverage for 1,393 treatment procedures",
+            "Free essential medicines at government facilities"
+        ],
+        "eligibility": "Families identified by SECC 2011 database, no restriction on family size",
+        "sla": {
+            "deliveryDays": 1,
+            "responseHours": 24
+        },
+        "coverageDistricts": [
+            "Pune",
+            "Mumbai",
+            "Nagpur",
+            "Nashik",
+            "Thane",
+            "Kolhapur"
+        ]
+    }
+]

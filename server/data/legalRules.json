@@ -1,0 +1,155 @@
+[
+    {
+        "id": "rule_rc_001",
+        "category": "ration_card",
+        "title": "Public Distribution System — Timely Delivery",
+        "description": "Ration entitlements must be delivered within 5 working days of the distribution cycle start date.",
+        "statute": "National Food Security Act, 2013 — Section 3",
+        "obligation": "State government must ensure monthly distribution of foodgrains to eligible households.",
+        "penalty": "Monetary penalty on responsible officials for non-compliance.",
+        "keywords": [
+            "ration",
+            "food",
+            "rice",
+            "wheat",
+            "delay",
+            "distribution",
+            "PDS",
+            "grain",
+            "supply"
+        ]
+    },
+    {
+        "id": "rule_rc_002",
+        "category": "ration_card",
+        "title": "Ration Card Issuance Timeline",
+        "description": "New ration card applications must be processed within 30 days of submission.",
+        "statute": "National Food Security Act, 2013 — Section 10",
+        "obligation": "District Supply Officer must process and issue ration cards within stipulated time.",
+        "penalty": "Disciplinary action for delays beyond 30 days.",
+        "keywords": [
+            "ration card",
+            "application",
+            "issuance",
+            "new card",
+            "BPL",
+            "APL",
+            "delay"
+        ]
+    },
+    {
+        "id": "rule_pn_001",
+        "category": "pension",
+        "title": "Old Age Pension — Regular Disbursement",
+        "description": "Pension amount must be disbursed monthly by the 7th of each month.",
+        "statute": "National Social Assistance Programme — IGNOAPS Guidelines",
+        "obligation": "District administration must ensure timely pension disbursement.",
+        "penalty": "Interest compensation for delays exceeding 15 days.",
+        "keywords": [
+            "pension",
+            "old age",
+            "payment",
+            "disbursement",
+            "delay",
+            "senior",
+            "elderly",
+            "monthly"
+        ]
+    },
+    {
+        "id": "rule_pn_002",
+        "category": "pension",
+        "title": "Pension Application Processing",
+        "description": "New pension applications must be verified and approved within 45 days.",
+        "statute": "NSAP Revised Guidelines 2014 — Clause 5.2",
+        "obligation": "Block Development Officer must verify eligibility and forward within 15 days.",
+        "penalty": "Administrative review and escalation to District Collector.",
+        "keywords": [
+            "pension",
+            "application",
+            "approval",
+            "verification",
+            "pending",
+            "new",
+            "registration"
+        ]
+    },
+    {
+        "id": "rule_hs_001",
+        "category": "housing",
+        "title": "Housing Scheme — Construction Timeline",
+        "description": "Sanctioned houses under PMAY must be constructed within 12 months of approval.",
+        "statute": "Pradhan Mantri Awas Yojana — Operational Guidelines 3.1",
+        "obligation": "Implementing agency must complete construction and hand over keys within timeline.",
+        "penalty": "Withholding of subsequent installments and blacklisting of contractor.",
+        "keywords": [
+            "house",
+            "housing",
+            "construction",
+            "PMAY",
+            "delay",
+            "building",
+            "shelter",
+            "home",
+            "dwelling"
+        ]
+    },
+    {
+        "id": "rule_hs_002",
+        "category": "housing",
+        "title": "Housing Subsidy Disbursement",
+        "description": "Subsidy installments must be released within 15 days of each construction milestone verification.",
+        "statute": "PMAY Guidelines — Section 4.5",
+        "obligation": "District authority must release funds after stage-wise inspection.",
+        "penalty": "Report to State Level Monitoring Committee.",
+        "keywords": [
+            "housing",
+            "subsidy",
+            "payment",
+            "installment",
+            "fund",
+            "release",
+            "money",
+            "amount"
+        ]
+    },
+    {
+        "id": "rule_hc_001",
+        "category": "healthcare",
+        "title": "Primary Health Center — Service Availability",
+        "description": "Every PHC must have a qualified doctor available during working hours (8 AM - 2 PM).",
+        "statute": "Indian Public Health Standards — PHC Guidelines",
+        "obligation": "State health department must ensure staffing at all PHCs.",
+        "penalty": "Reporting to District Health Officer and corrective staffing action.",
+        "keywords": [
+            "doctor",
+            "PHC",
+            "hospital",
+            "health center",
+            "medical",
+            "staff",
+            "absent",
+            "unavailable"
+        ]
+    },
+    {
+        "id": "rule_hc_002",
+        "category": "healthcare",
+        "title": "Free Essential Medicines",
+        "description": "Essential medicines listed under NHM must be provided free of cost at government health facilities.",
+        "statute": "National Health Mission — Free Drug Service Guidelines",
+        "obligation": "Health facility must maintain stock of essential medicines and provide free to patients.",
+        "penalty": "Supply chain audit and administrative action against facility head.",
+        "keywords": [
+            "medicine",
+            "drug",
+            "free",
+            "cost",
+            "pharmacy",
+            "treatment",
+            "stock",
+            "unavailable",
+            "expensive"
+        ]
+    }
+]

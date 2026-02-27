@@ -1,0 +1,326 @@
+[
+    {
+        "id": "cmp_001",
+        "category": "ration_card",
+        "description": "Have not received ration for the past 2 months. The PDS shop owner says supply has not arrived despite it being distributed in nearby villages.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-15T09:30:00Z"
+    },
+    {
+        "id": "cmp_002",
+        "category": "ration_card",
+        "description": "Ration shop only gave us rice, no wheat or sugar this month. When asked, shopkeeper said quota was reduced without explanation.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-16T11:00:00Z"
+    },
+    {
+        "id": "cmp_003",
+        "category": "ration_card",
+        "description": "My family has a BPL card but the dealer refuses to give us our food grain entitlement saying our name is not in the system.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "investigating",
+        "timestamp": "2026-01-18T14:15:00Z"
+    },
+    {
+        "id": "cmp_004",
+        "category": "ration_card",
+        "description": "The ration distribution center in our area opens only 2 days a month instead of the required 5 days, making it impossible for working families.",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-19T08:45:00Z"
+    },
+    {
+        "id": "cmp_005",
+        "category": "pension",
+        "description": "My mother is 75 years old and has not received pension for the last 4 months. We have visited the office multiple times but they keep saying it is under processing.",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-10T10:20:00Z"
+    },
+    {
+        "id": "cmp_006",
+        "category": "pension",
+        "description": "Old age pension application submitted 3 months ago. No update, no acknowledgment. When we go to the block office, they ask us to come back next week.",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-12T15:30:00Z"
+    },
+    {
+        "id": "cmp_007",
+        "category": "pension",
+        "description": "Pension amount reduced from Rs 500 to Rs 200 without any notice or reason. No one in the office can explain why.",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "status": "investigating",
+        "timestamp": "2026-01-14T09:10:00Z"
+    },
+    {
+        "id": "cmp_008",
+        "category": "pension",
+        "description": "My father passed away and now they say my widowed mother cannot get pension because the name change is pending. It has been 6 months of back and forth.",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-20T13:00:00Z"
+    },
+    {
+        "id": "cmp_009",
+        "category": "housing",
+        "description": "PMAY house was sanctioned 18 months ago. Only foundation was laid and construction stopped. Contractor has disappeared and no authority is taking responsibility.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-08T07:45:00Z"
+    },
+    {
+        "id": "cmp_010",
+        "category": "housing",
+        "description": "Housing subsidy second installment not received despite completing the construction milestone 4 months ago. Inspector says file is stuck.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "investigating",
+        "timestamp": "2026-01-11T16:20:00Z"
+    },
+    {
+        "id": "cmp_011",
+        "category": "housing",
+        "description": "We were promised a house under government scheme two years ago. Still living in a temporary shelter. Multiple applications yielded no results.",
+        "district": "Thane",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-22T10:00:00Z"
+    },
+    {
+        "id": "cmp_012",
+        "category": "housing",
+        "description": "Quality of PMAY construction is very poor. Walls have cracks within 6 months of completion. Contractor used sub-standard material.",
+        "district": "Pune",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-25T11:30:00Z"
+    },
+    {
+        "id": "cmp_013",
+        "category": "healthcare",
+        "description": "Went to Primary Health Center with high fever. No doctor available for 3 consecutive days. Only a compounder was there who gave paracetamol.",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-05T08:00:00Z"
+    },
+    {
+        "id": "cmp_014",
+        "category": "healthcare",
+        "description": "Government hospital said free medicines are out of stock and asked us to buy from outside pharmacy. We spent Rs 3000 which we cannot afford.",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-07T14:45:00Z"
+    },
+    {
+        "id": "cmp_015",
+        "category": "healthcare",
+        "description": "Ayushman Bharat card holder but hospital refused cashless treatment saying they are not accepting government patients this month.",
+        "district": "Nashik",
+        "state": "Maharashtra",
+        "status": "investigating",
+        "timestamp": "2026-01-09T12:30:00Z"
+    },
+    {
+        "id": "cmp_016",
+        "category": "healthcare",
+        "description": "PHC in our village has been closed for 2 weeks. Nearest hospital is 30 km away. Villagers have to travel far even for basic treatment.",
+        "district": "Nagpur",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-17T09:00:00Z"
+    },
+    {
+        "id": "cmp_017",
+        "category": "ration_card",
+        "description": "Applied for new ration card 45 days ago. Still no response. The office says they are backlogged and cannot give a timeline.",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-21T10:30:00Z"
+    },
+    {
+        "id": "cmp_018",
+        "category": "healthcare",
+        "description": "Ambulance service called during emergency but arrived after 3 hours. My grandmother with chest pain had to wait. No accountability.",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-23T17:00:00Z"
+    },
+    {
+        "id": "cmp_019",
+        "category": "pension",
+        "description": "Widow pension stopped suddenly after receiving for 2 years. Office says re-verification needed but keeps postponing the date.",
+        "district": "Kolhapur",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-24T11:15:00Z"
+    },
+    {
+        "id": "cmp_020",
+        "category": "housing",
+        "description": "Applied for housing benefit under PMAY scheme. Was told we are not eligible even though our income is below the threshold. No written rejection given.",
+        "district": "Mumbai",
+        "state": "Maharashtra",
+        "status": "submitted",
+        "timestamp": "2026-01-26T09:30:00Z"
+    },
+    {
+        "id": "cmp_021",
+        "category": "ration_card",
+        "description": "Anna Bhagya rice not distributed for 3 months in our ward. The FPS dealer says Karnataka government has not released the stock. Families are going hungry.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-28T08:00:00Z"
+    },
+    {
+        "id": "cmp_022",
+        "category": "ration_card",
+        "description": "We have Antyodaya card but the ration shop gives only half the entitled quantity. When we complaint, dealer threatens to remove our name from the list.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-29T10:30:00Z"
+    },
+    {
+        "id": "cmp_023",
+        "category": "ration_card",
+        "description": "BPL ration card application rejected without explanation. We submitted all documents including income certificate. Nobody in the taluk office responds to our queries.",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "status": "investigating",
+        "timestamp": "2026-01-30T14:00:00Z"
+    },
+    {
+        "id": "cmp_024",
+        "category": "ration_card",
+        "description": "Fair price shop in our village opens erratically, sometimes just one day in a month. By the time most people go, essential items like sugar and kerosene are finished.",
+        "district": "Hubli",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-01T09:15:00Z"
+    },
+    {
+        "id": "cmp_025",
+        "category": "pension",
+        "description": "Sandhya Suraksha pension application pending for 8 months. Visited the Gram Panchayat multiple times. They say it is forwarded to the taluk but taluk office has no record.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-20T11:00:00Z"
+    },
+    {
+        "id": "cmp_026",
+        "category": "pension",
+        "description": "My father who is 80 years old was getting Rs 600 monthly pension. Since last 5 months, payments have stopped. Bank says no credit from government side.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-22T15:30:00Z"
+    },
+    {
+        "id": "cmp_027",
+        "category": "pension",
+        "description": "Widow pension denied because they say my Aadhaar is not linked. I have linked it 3 times at the Aadhaar center. Officials keep asking me to come back.",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-25T09:45:00Z"
+    },
+    {
+        "id": "cmp_028",
+        "category": "housing",
+        "description": "Basava Vasathi Yojane house sanctioned 2 years ago. Only received first installment of Rs 50000. Second and third installments not credited despite construction completion.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-18T10:00:00Z"
+    },
+    {
+        "id": "cmp_029",
+        "category": "housing",
+        "description": "Ashraya house construction stopped midway. Contractor says material cost has gone up and government sanctioned amount is not enough. No official has visited the site.",
+        "district": "Hubli",
+        "state": "Karnataka",
+        "status": "investigating",
+        "timestamp": "2026-01-27T14:30:00Z"
+    },
+    {
+        "id": "cmp_030",
+        "category": "housing",
+        "description": "Applied for Ambedkar housing scheme 14 months ago. Was told approval will come in 3 months. Still waiting. Multiple RTI applications also went unanswered.",
+        "district": "Mangalore",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-02T08:30:00Z"
+    },
+    {
+        "id": "cmp_031",
+        "category": "healthcare",
+        "description": "Arogya Karnataka card not accepted at the district hospital. They say the scheme is suspended in our area. Had to pay Rs 5000 out of pocket for my child surgery.",
+        "district": "Bengaluru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-15T12:00:00Z"
+    },
+    {
+        "id": "cmp_032",
+        "category": "healthcare",
+        "description": "Government PHC in our village has no medicines, no staff, and only opens twice a week. Pregnant women have to travel 25 km for basic checkups.",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-01-19T07:30:00Z"
+    },
+    {
+        "id": "cmp_033",
+        "category": "healthcare",
+        "description": "Called 108 ambulance during cardiac emergency. It took 2 hours to arrive. My uncle did not survive. There must be accountability for these delays.",
+        "district": "Hubli",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-03T16:45:00Z"
+    },
+    {
+        "id": "cmp_034",
+        "category": "healthcare",
+        "description": "Yashaswini health insurance claim rejected by hospital even though our premium is up to date. Hospital says they have not received reimbursement from government.",
+        "district": "Mysuru",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-05T10:00:00Z"
+    },
+    {
+        "id": "cmp_035",
+        "category": "pension",
+        "description": "Disability pension stopped after annual verification even though I submitted all documents. Told to reapply from scratch. This is harassment of disabled citizens.",
+        "district": "Mangalore",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-06T13:00:00Z"
+    },
+    {
+        "id": "cmp_036",
+        "category": "ration_card",
+        "description": "Our ration card was cancelled without notice during the Aadhaar seeding process. Family of 6 has been without ration for 4 months. Multiple visits to the office yielded nothing.",
+        "district": "Belagavi",
+        "state": "Karnataka",
+        "status": "submitted",
+        "timestamp": "2026-02-07T09:00:00Z"
+    }
+]
